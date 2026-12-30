@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Bernardo 👋
 
-<!--
-**Bersequeira/Bersequeira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer focused on reliable UI, client-side logic, and real-world production fixes.
 
-Here are some ideas to get you started:
+- 🛠️ Core stack: **React**, **TypeScript**, **JavaScript**, **WordPress**
+- 📚 Currently digging deeper into backend fundamentals & full-stack workflows
+- 📍 Managua, Nicaragua
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Stack
+![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,wordpress,git)
+
+### Where to find me
+- [Portfolio](https://bersequeira.github.io) · [LinkedIn](https://linkedin.com/in/TU-USUARIO) · [Email](mailto:bertestproject@gmail.com)
